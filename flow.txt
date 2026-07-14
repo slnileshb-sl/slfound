@@ -1,0 +1,11 @@
+Razorpay  PG - Medium or platform - to transfer and accept amount on website or app ios etc
+
+2% , 1% based on merchant(flipkart, insta mojo, amaozone, zomato swiggy etc)
+
+Payment aggregator
+
+
+Nodle account escrow open 
+
+customer(user) Pay ->  SLPAY PLATFORM  -> Nodel Account -> (T1) Bank account (Merchant Flipkart)
+500 -> SLPAY -> 500 -> (T1) Bank Account (Merchant Flipkart)
